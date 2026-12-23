@@ -1,1 +1,13 @@
-theme: jekyll-theme-cayman
+title: 学习笔记
+description: Learning notes on machine learning and language models
+lang: zh-CN
+markdown: kramdown
+permalink: /notes/:year/:month/:day/:title/
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

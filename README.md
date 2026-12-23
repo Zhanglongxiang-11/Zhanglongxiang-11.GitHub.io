@@ -1,37 +1,23 @@
-## Welcome to GitHub Pages
+# 学习笔记 / Learning Notes
 
-You can use the [editor on GitHub](https://github.com/Zhanglongxiang-11/Zhanglongxiang-11.GitHub.io/edit/main/README.md) to maintain and preview the content for your website in Markdown files.
+A lightweight Jekyll-based learning-notes blog for GitHub Pages. The two public course indexes start empty:
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+- `/rl/` — OpenAI Spinning Up
+- `/cs336/` — Stanford CS336
 
-### Markdown
+## Content
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+Only publish reviewed, public-ready notes. Private calendars, check-in links, personal feedback, and other private data must not be included. Keep unreviewed drafts out of the public repository itself.
 
-```markdown
-Syntax highlighted code block
+When ready to publish a post, use Jekyll's `_posts/YYYY-MM-DD-slug.md` convention. The course listing recognizes `course: rl` or `course: cs336`, and the post layout uses `title`, `date`, optional `lesson` and `kind` and `tags`. Set `draft: false` for an approved public post. A draft flag does not make a commit to a public repository private.
 
-# Header 1
-## Header 2
-### Header 3
+Keep the post's images in `assets/img/` and use the site's relative URL filter when linking them. The site uses local CSS and no third-party scripts or fonts.
 
-- Bulleted
-- List
+## Structure
 
-1. Numbered
-2. List
+- `index.html`: home and course directory
+- `rl/index.html`, `cs336/index.html`: course archives
+- `_layouts/`, `_includes/`: shared templates
+- `assets/css/style.css`: responsive theme
 
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
-```
-
-For more details see [Basic writing and formatting syntax](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/Zhanglongxiang-11/Zhanglongxiang-11.GitHub.io/settings/pages). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://support.github.com/contact) and we’ll help you sort it out.
+The previous main branch snapshot remains preserved in Git history and the backup branch.

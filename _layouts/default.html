@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="header">
+    <nav class="shell nav" aria-label="主导航">
+      <a class="wordmark" href="{{ '/' | relative_url }}"><span class="mark" aria-hidden="true">L</span><span>学习笔记<span class="subtitle">LEARNING NOTES</span></span></a>
+      <div class="links">
+        <a href="{{ '/rl/' | relative_url }}"{% if page.url == '/rl/' %} aria-current="page"{% endif %}>强化学习</a>
+        <a href="{{ '/cs336/' | relative_url }}"{% if page.url == '/cs336/' %} aria-current="page"{% endif %}>CS336</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="shell main">{{ content }}</main>
+  <footer class="shell footer"><span>学习笔记 · Learning Notes</span><a href="{{ '/' | relative_url }}">首页 ↑</a></footer>
+</body>
+</html>

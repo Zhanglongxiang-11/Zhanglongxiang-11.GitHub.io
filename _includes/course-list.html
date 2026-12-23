@@ -1,0 +1,13 @@
+{% assign found = false %}
+<ul class="posts">
+  {% for post in site.posts %}
+    {% if post.draft != true %}
+      {% assign course_key = post.course | default: "" | downcase %}
+      {% if course_key == include.key or post.course == include.cn or course_key == include.alt or course_key == include.alt2 %}
+        {% assign found = true %}
+        <li><a href="{{ post.url | relative_url }}"><span>{{ post.title | escape }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time></a></li>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+</ul>
+{% unless found %}<div class="empty"><span aria-hidden="true">○</span><h2>暂无文章</h2><p>本栏目已建立，等待第一篇学习笔记。</p></div>{% endunless %}

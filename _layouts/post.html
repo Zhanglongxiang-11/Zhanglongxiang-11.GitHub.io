@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article class="prose">
+  <p class="eyebrow">{{ page.course | default: "学习笔记" | escape }}{% if page.lesson %} / {{ page.lesson | escape }}{% endif %}</p>
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.date %}<p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>{% endif %}
+  {{ content }}
+</article>
