@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="350" viewBox="0 0 700 350" role="img" aria-labelledby="title desc">
+<title id="title">两种方式选择右路</title><desc id="desc">甲记住两条路的总分直接比较回报，乙预测下一状态和奖励并推演结果，两者最终都选择右路。</desc>
+<rect x="1" y="1" width="698" height="348" rx="16" fill="#f5f4ef" stroke="#ccd5cf"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#52665b"/></marker></defs>
+<g font-family="system-ui, sans-serif" text-anchor="middle" font-size="17" fill="#202725">
+<g fill="#e5eee4" stroke="#25644e"><rect x="24" y="25" width="310" height="66" rx="10"/><rect x="24" y="134" width="310" height="59" rx="10"/></g>
+<g fill="#e6eaf5" stroke="#384f88"><rect x="366" y="25" width="310" height="66" rx="10"/><rect x="366" y="134" width="310" height="59" rx="10"/></g>
+<text x="179" y="64">甲：记住两条路的总分</text><text x="521" y="64">乙：预测下一状态和奖励</text><text x="179" y="169">直接比较回报</text><text x="521" y="169">先推演不同路线的结果</text>
+<g stroke="#52665b" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M179 91V134"/><path d="M521 91V134"/><path d="M179 193V218Q179 235 200 245L275 274"/><path d="M521 193V218Q521 235 500 245L425 274"/></g>
+<rect x="240" y="274" width="220" height="52" rx="10" fill="#fffefa" stroke="#52665b"/><text x="350" y="306">选择右路</text></g></svg>
