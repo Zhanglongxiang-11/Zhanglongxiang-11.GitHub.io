@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="438" viewBox="0 0 660 438" role="img" aria-labelledby="title desc"><title id="title">机器人选路游戏</title><desc id="desc">同一个岔路口出发，左路立即得到2分并结束；右路先得0分到宝箱前，开箱得到5分后结束。</desc>
+<rect x="1" y="1" width="658" height="436" rx="18" fill="#f5f4ef" stroke="#ccd5cf"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto" viewBox="0 0 10 10"><path d="M0 0L10 5L0 10z" fill="#596b60"/></marker></defs>
+<g stroke="#596b60" stroke-width="2.8" fill="none" marker-end="url(#arrow)"><path d="M330 82V104Q330 119 315 126L166 174"/><path d="M330 82V104Q330 119 345 126L494 174"/><path d="M494 246V306"/></g>
+<g font-family="system-ui, sans-serif" text-anchor="middle" font-size="23" fill="#202725">
+<rect x="230" y="20" width="200" height="62" rx="12" fill="#fffefa" stroke="#596b60"/><text x="330" y="59" font-weight="700">岔路口 S</text>
+<rect x="38" y="174" width="256" height="72" rx="12" fill="#e5eee4" stroke="#25644e"/><text x="166" y="204" font-weight="700">左路：+2 分</text><text x="166" y="232" font-size="19">终点 L</text>
+<rect x="366" y="174" width="256" height="72" rx="12" fill="#e6eaf5" stroke="#384f88"/><text x="494" y="204" font-weight="700">右路：0 分</text><text x="494" y="232" font-size="19">中途 M</text>
+<text x="550" y="286" font-size="18">开箱</text>
+<rect x="366" y="306" width="256" height="72" rx="12" fill="#e6eaf5" stroke="#384f88"/><text x="494" y="336" font-weight="700">+5 分</text><text x="494" y="364" font-size="19">终点 R</text>
+<text x="166" y="410" font-size="22" font-weight="650" fill="#25644e">整局：2 分</text><text x="494" y="410" font-size="22" font-weight="650" fill="#384f88">整局：0 + 5 = 5 分</text>
+</g></svg>
