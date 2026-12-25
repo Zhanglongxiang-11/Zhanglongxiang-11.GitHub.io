@@ -1,0 +1,38 @@
+/* Mathematical typesetting for articles only; the site uses its existing editorial theme. */
+.prose .katex { font-size: 1.06em; }
+.prose .katex-display {
+  display: block;
+  max-width: 100%;
+  margin: 1.25rem 0;
+  padding: .35rem 0 .50rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+.prose .katex-display > .katex {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+  box-sizing: border-box;
+  padding-inline: .2rem;
+  text-align: center;
+  font-size: 1.15em;
+}
+.prose .katex-display:focus-visible {
+  outline: 2px solid var(--rl);
+  outline-offset: 3px;
+}
+.prose .katex-display .katex-html {
+  display: block;
+}
+.prose .math-source-error {
+  color: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width:600px) {
+  .prose .katex-display {margin: 1rem 0; padding-block:.3rem .45rem}
+  .prose .katex-display > .katex {font-size:1.08em;}
+  .prose .katex {font-size:1.02em;}
+}

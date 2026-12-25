@@ -2,6 +2,8 @@ title: Longxiang Zhang
 description: A personal technical blog on machine learning and language models
 lang: zh-CN
 markdown: kramdown
+kramdown:
+  math_engine: mathjax
 permalink: /notes/:year/:month/:day/:title/
 exclude:
   - README.md

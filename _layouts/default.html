@@ -7,6 +7,13 @@
   <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}">
+  {% if page.layout == 'post' %}
+  <link rel="stylesheet" href="{{ '/assets/vendor/katex-0.19.1/katex.min.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/math-v1.css' | relative_url }}">
+  <script defer src="{{ '/assets/vendor/katex-0.19.1/katex.min.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/vendor/katex-0.19.1/contrib/auto-render.min.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/math-v1.js' | relative_url }}"></script>
+  {% endif %}
 </head>
 <body{% if page.home %} class="home-page"{% endif %}>
   <a class="skip" href="#main">跳至正文</a>
