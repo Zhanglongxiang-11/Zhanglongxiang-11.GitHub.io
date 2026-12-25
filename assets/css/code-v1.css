@@ -1,0 +1,89 @@
+/* Rouge tokens: a quiet, paper-like palette. No client-side highlighter needed. */
+.prose {
+  --code-bg: #fffefa;
+  --code-rule: #d5dcd4;
+  --code-fg: #26352f;
+  --code-muted: #59665e;
+  --code-key: #3a4e85;
+  --code-fn: #205f4a;
+  --code-string: #8b3d29;
+  --code-number: #704795;
+}
+.prose > div.highlighter-rouge,
+.prose > div.highlight,
+.prose li > div.highlighter-rouge {
+  position: relative;
+  max-width: 100%;
+  min-width: 0;
+  margin: 1.45rem 0 1.7rem;
+}
+.prose pre {
+  max-width: 100%;
+  margin: 0;
+  padding: 1.05rem 1.25rem;
+  border: 1px solid var(--code-rule);
+  border-radius: .45rem;
+  color: var(--code-fg);
+  background: var(--code-bg);
+  overflow: auto;
+  white-space: pre;
+  overscroll-behavior-x: contain;
+  tab-size: 4;
+  font: .86rem/1.7 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
+}
+.prose pre code {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  padding: 0;
+  white-space: inherit;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.prose :not(pre) > code { font-size: .91em; }
+.prose div[class*="language-"].highlighter-rouge::before {
+  content: "Code";
+  display: block;
+  padding: .28rem .88rem;
+  border: 1px solid var(--code-rule);
+  border-bottom: 0;
+  border-radius: .45rem .45rem 0 0;
+  background: var(--code-bg);
+  color: var(--code-muted);
+  font: 650 .68rem/1.6 system-ui,sans-serif;
+  letter-spacing: .08em;
+}
+.prose div.language-python.highlighter-rouge::before { content: "Python"; }
+.prose div.language-py.highlighter-rouge::before { content: "Python"; }
+.prose div.language-javascript.highlighter-rouge::before { content: "JavaScript"; }
+.prose div.language-bash.highlighter-rouge::before { content: "Shell"; }
+.prose div.language-sh.highlighter-rouge::before { content: "Shell"; }
+.prose div.language-cpp.highlighter-rouge::before { content: "C++"; }
+.prose div.language-json.highlighter-rouge::before { content: "JSON"; }
+.prose div.language-yaml.highlighter-rouge::before { content: "YAML"; }
+.prose div.language-text.highlighter-rouge::before,
+.prose div.language-plaintext.highlighter-rouge::before { content: "Text"; }
+.prose div.language-pseudocode.highlighter-rouge::before { content: "Pseudocode"; }
+.prose div[class*="language-"].highlighter-rouge pre { border-radius: 0 0 .45rem .45rem; }
+.prose .highlight :is(.c,.c1,.cm,.cp,.cs,.ch,.cpf,.sd,.gh,.go) { color: var(--code-muted); }
+.prose .highlight :is(.k,.kc,.kd,.kn,.kp,.kr,.kt,.ow,.nt) { color: var(--code-key); font-weight: 650; }
+.prose .highlight :is(.nf,.fm,.nc,.nb,.bp,.nd,.na,.ne,.nn) { color: var(--code-fn); }
+.prose .highlight :is(.s,.s1,.s2,.sa,.sb,.sc,.se,.sh,.si,.sr,.ss,.sx,.dl) { color: var(--code-string); }
+.prose .highlight :is(.m,.mi,.mf,.mh,.mb,.mo,.il,.mx) { color: var(--code-number); }
+.prose .highlight :is(.o,.p) { color: var(--code-fg); }
+.prose pre:focus-visible { outline: 2px solid var(--code-key); outline-offset: 3px; }
+@media (max-width: 600px) {
+  .prose pre { font-size: .8rem; padding: .85rem .9rem; }
+}
+@media (prefers-color-scheme: dark) {
+  .prose {
+    --code-bg: #242e27;
+    --code-rule: #405047;
+    --code-fg: #e9efe8;
+    --code-muted: #b6c4b9;
+    --code-key: #bdcafa;
+    --code-fn: #a4ddbd;
+    --code-string: #f2b49f;
+    --code-number: #d7b5f6;
+  }
+}
