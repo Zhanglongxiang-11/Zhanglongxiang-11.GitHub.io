@@ -1,0 +1,14 @@
+/* Three-topic layout, preserving the original two course cards. */
+@media (min-width: 701px) {
+  .home-page .cover-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1rem, 2.5vw, 1.85rem);
+  }
+}
+@media (max-width: 700px) {
+  .home-page .cover-grid { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 480px) {
+  .header .nav { flex-wrap: wrap; align-content: center; gap: .4rem .8rem; padding-block: .7rem; }
+  .header .nav .links { flex: 0 0 100%; justify-content: flex-start; gap: clamp(.8rem, 4vw, 1.3rem); white-space: nowrap; }
+}

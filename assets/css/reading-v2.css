@@ -1,0 +1,23 @@
+/* Chinese long-form article prose, separate from navigation, headings and figure lettering. */
+@font-face {
+  font-family: "Blog Song SC";
+  src: url("../fonts/song-v1/BlogSongSC-v2.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3000-9FFF;
+}
+.prose :is(p, li, td, th, blockquote, figcaption) {
+  font-family: "Songti SC", STSong, SimSun, "Noto Serif CJK SC", "Blog Song SC", "Noto Serif SC", Georgia, serif;
+  line-height: 1.85;
+}
+.prose p, .prose li, .prose blockquote { font-size: 1.025rem; }
+.prose img[src$="-ad-v1.webp"] {
+  display: block;
+  width: min(100%, 720px);
+  height: auto;
+  margin-inline: auto;
+}
+@media (max-width: 600px) {
+  .prose p, .prose li, .prose blockquote { font-size: 1rem; line-height: 1.85; }
+}

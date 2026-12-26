@@ -7,8 +7,9 @@
   <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/topics-v1.css' | relative_url }}">
   {% if page.layout == 'post' %}
-  <link rel="stylesheet" href="{{ '/assets/css/reading-v1.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/reading-v2.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/code-v1.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/vendor/katex-0.19.1/katex.min.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/math-v1.css' | relative_url }}">
@@ -25,6 +26,7 @@
       <div class="links">
         <a href="{{ '/rl/' | relative_url }}"{% if page.url == '/rl/' %} aria-current="page"{% endif %}>强化学习</a>
         <a href="{{ '/cs336/' | relative_url }}"{% if page.url == '/cs336/' %} aria-current="page"{% endif %}>CS336</a>
+        <a href="{{ '/mao/' | relative_url }}"{% if page.url == '/mao/' %} aria-current="page"{% endif %}>毛选精读</a>
       </div>
     </nav>
   </header>
